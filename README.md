@@ -1,10 +1,17 @@
-# Pham Tien Phat
+### Hi, I’m Phat 👋
 
-I build data pipelines and Android applications for laboratory research.
+**Software Engineering · Data Engineering**<br>
+I build Android apps and batch and streaming data pipelines.
 
-## Selected projects
+---
 
-- [ColoriSense](https://github.com/tapheret1/colorisense-app) — Android app for image-based colorimetric analysis and experimental records.
-- [Data Engineering Portfolio](https://github.com/tapheret1/data-engineering-portfolio) — Python ETL, PostgreSQL warehousing, and Airflow orchestration.
-- [Event Analytics Pipeline](https://github.com/tapheret1/event-analytics-pipeline) — E-commerce event analytics with Airflow, dbt, and Streamlit.
-- [Realtime Crypto Pipeline](https://github.com/tapheret1/realtime-crypto-pipeline) — Market-data streaming with Kafka, Spark, and PostgreSQL.
+### Tech Stack
+
+![Kotlin, Flutter, Python, PostgreSQL, Docker, and GitHub Actions](https://skillicons.dev/icons?i=kotlin,flutter,python,postgres,docker,githubactions&theme=dark)
+
+---
+
+### Selected Projects
+
+- **SE** · [ColoriSense](https://github.com/tapheret1/colorisense-app) · [Didya](https://github.com/tapheret1/didya-app)
+- **DE** · [Realtime Crypto Pipeline](https://github.com/tapheret1/realtime-crypto-pipeline) · [Data Engineering Portfolio](https://github.com/tapheret1/data-engineering-portfolio)
