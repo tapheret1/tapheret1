@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="312" viewBox="0 0 900 312" role="img" aria-labelledby="title desc">
+  <!-- Adapted from Paper Signal by Arta Bidkhori. See assets/PAPER-SIGNAL-LICENSE.txt. -->
+  <title id="title">Pham Tien Phat</title>
+  <desc id="desc">Editorial profile cover with a cobalt underline and a PTP monogram in a lime circle on coral.</desc>
+  <defs>
+    <pattern id="paper-grain" width="19" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="4" r=".65" fill="#171717" opacity=".17"/>
+      <circle cx="13" cy="12" r=".45" fill="#171717" opacity=".14"/>
+    </pattern>
+    <pattern id="print-dots" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".8" fill="#171717" opacity=".22"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="310" rx="6" fill="#f3eedf" stroke="#171717" stroke-opacity=".28"/>
+  <rect x="1" y="1" width="898" height="310" rx="6" fill="url(#paper-grain)"/>
+  <path d="M32 58h836M32 266h836" stroke="#171717" stroke-width="1.5"/>
+
+  <text x="34" y="40" fill="#171717" font-family="Consolas, monospace" font-size="16" font-weight="700" letter-spacing="1.6">@tapheret1</text>
+  <rect x="816" y="28" width="12" height="12" fill="#2348f5"/>
+  <rect x="835" y="28" width="12" height="12" fill="#ff6559"/>
+  <rect x="854" y="28" width="12" height="12" fill="#c8ef54"/>
+
+  <text x="34" y="151" fill="#171717" font-family="Georgia, serif" font-size="62" font-weight="700" letter-spacing="-2">Pham Tien Phat</text>
+  <rect x="38" y="169" width="440" height="9" fill="#2348f5"/>
+
+  <path d="M595 80h250v164H595z" fill="#171717"/>
+  <path d="M581 71h252v161H581z" fill="#ff6559"/>
+  <path d="M581 71h252v161H581z" fill="url(#print-dots)"/>
+  <ellipse cx="707" cy="152" rx="83" ry="22" transform="rotate(-25 707 152)" fill="none" stroke="#171717" stroke-width="2"/>
+  <circle cx="707" cy="152" r="63" fill="#c8ef54" stroke="#171717" stroke-width="1.6"/>
+  <text x="707" y="169" text-anchor="middle" fill="#171717" font-family="Georgia, serif" font-size="49" font-weight="700" letter-spacing="-2">PTP</text>
+
+  <text x="38" y="220" fill="#171717" font-family="Georgia, serif" font-size="25" font-style="italic">I build Android apps and data pipelines.</text>
+</svg>
