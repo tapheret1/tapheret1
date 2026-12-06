@@ -9,5 +9,3 @@ My research interests include software architecture, cloud computing, and multi-
 ### Tech Stack
 
 ![Python, PostgreSQL, Docker, GitHub Actions, Kotlin, and Flutter](https://skillicons.dev/icons?i=python,postgres,docker,githubactions,kotlin,flutter&theme=dark)
-
-Kafka · Spark · Airflow · dbt · Ray
