@@ -6,6 +6,3 @@ I’m pursuing a career in data engineering. I build batch and streaming pipelin
 
 My research interests include software architecture, cloud computing, and multi-tenant systems. My current research compares Ray and Kafka-based approaches to stream processing under skewed workloads.
 
-### Tech Stack
-
-![Python, PostgreSQL, Docker, GitHub Actions, Kotlin, and Flutter](https://skillicons.dev/icons?i=python,postgres,docker,githubactions,kotlin,flutter&theme=dark)
