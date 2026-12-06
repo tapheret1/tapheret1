@@ -1,4 +1,4 @@
-![Pham Tien Phat · Data engineering and distributed systems](./assets/paper-signal-cover.svg)
+![Pham Tien Phat · Data engineering and distributed systems](./assets/paper-signal-navy.svg)
 
 ### About
 
